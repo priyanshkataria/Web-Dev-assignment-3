@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 80%;
+            min-height: 80vh;
+            margin: auto;
+            padding: 20px;
+            background-color: #f2f2f2;
+        }
+
+        .profile-card {
+            width: 25rem;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+            text-align: center;
+        }
+
+        .profile-card img {
+            width: 30%;
+        }
+
+        .profile-card h1 {
+            font-size: 2rem;
+        }
+
+        .profile-card p {
+            font-size: 1em;
+        }
+
+        .profile-card button {
+            padding: 0.8em 1.5em;
+        }
+
+        .flex-container {
+            margin: 30px auto;
+            width: 80%;
+        }
+
+        .flex-header, .flex-footer {
+            padding: 25px;
+            text-align: center;
+            background-color: lightblue;
+            margin-bottom: 10px;
+        }
+
+        .flex-middle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .flex-sidebar {
+            width: 25%;
+            padding: 50px 10px;
+            text-align: center;
+            background-color: pink;
+        }
+
+        .flex-content {
+            width: 75%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .flex-content div {
+            padding: 35px;
+            text-align: center;
+            background-color: lightgreen;
+        }
+
+        .flex-content div:last-child {
+            background-color: wheat;
+        }
+
+        .grid-container {
+            width: 80%;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        }
+
+        .grid-container div {
+            padding: 35px;
+            text-align: center;
+        }
+
+        .grid-header {
+            grid-column: 1 / 4;
+            background-color: lightblue;
+        }
+
+        .grid-sidebar {
+            background-color: pink;
+        }
+
+        .grid-main {
+            grid-column: 2 / 4;
+            background-color: lightgreen;
+        }
+
+        .grid-box1 {
+            background-color: wheat;
+        }
+
+        .grid-box2 {
+            background-color: lavender;
+        }
+
+        .grid-box3 {
+            background-color: powderblue;
+        }
+
+        .grid-footer {
+            grid-column: 1 / 4;
+            background-color: lightgray;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Task 1: Profile Dashboard</h2>
+    <div class="container">
+        <div class="profile-card">
+            <img src="profile.jpg" alt="Profile Image">
+            <h1>My Profile</h1>
+            <p>Hello! My name is Priyansh. I am a student at K.R. Mangalam University pursueing my B.Tech CSE ( Data Science ) degree .</p>
+            <button>View Profile</button>
+        </div>
+    </div>
+
+    <h2>Task 2: Flexbox Layout</h2>
+    <div class="flex-container">
+        <div class="flex-header">Header</div>
+
+        <div class="flex-middle">
+            <div class="flex-sidebar">Sidebar</div>
+
+            <div class="flex-content">
+                <div>Content 1</div>
+                <div>Content 2</div>
+            </div>
+        </div>
+
+        <div class="flex-footer">Footer</div>
+    </div>
+
+    <h2>Task 3: Grid Layout</h2>
+    <div class="grid-container">
+        <div class="grid-header">Header</div>
+        <div class="grid-sidebar">Sidebar</div>
+        <div class="grid-main">Main Content</div>
+        <div class="grid-box1">Box 1</div>
+        <div class="grid-box2">Box 2</div>
+        <div class="grid-box3">Box 3</div>
+        <div class="grid-footer">Footer</div>
+    </div>
+
+</body>
+</html>
